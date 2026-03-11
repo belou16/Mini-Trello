@@ -52,7 +52,7 @@ Ouvrir `index.html` dans un navigateur — aucune installation requise.
 
 ## Auteurs
 
-**Armando DAPA** & **Titouan Conquéré de Monbrison**
+**Armando DAPA**
 
 ---
 
